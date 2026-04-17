@@ -1,0 +1,27 @@
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.page-bg {
+  background: linear-gradient(180deg, #f4f7fb 0%, #eef2f7 100%);
+}
+
+.intro-text {
+  max-width: 640px;
+}
+
+.card {
+  border-radius: 20px;
+}
+
+.form-control,
+.form-select,
+.btn,
+.list-group-item {
+  border-radius: 14px;
+}
